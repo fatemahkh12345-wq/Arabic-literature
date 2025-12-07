@@ -1,0 +1,199 @@
+/* ------------------------------------------------------------------ */
+/* أنماط جديدة: البني والذهبي (للتراث العربي)          */
+/* ------------------------------------------------------------------ */
+
+/* الألوان الأساسية الجديدة:
+   - بني داكن (Dark Brown): #5D4037
+   - بيج رملي (Sand/Beige): #F5F5DC
+   - ذهبي فاتح (Light Gold/Ochre): #E9C46A
+   - بني متوسط (Medium Brown): #795548
+*/
+
+body {
+    /* خلفية متدرجة بالبني والبيج توحي بورق البردي أو الصحراء */
+    background: linear-gradient(to bottom, #F5F5DC, #E9C46A 10%, #795548);
+    color: #5D4037; /* لون نص بني داكن */
+    font-family: 'Amiri', 'Traditional Arabic', serif; /* خطوط عربية كلاسيكية */
+    margin: 0;
+    padding: 0;
+    line-height: 1.8;
+    /* خط أساسي أكبر قليلاً */
+    font-size: 1.1em; 
+}
+
+header {
+    background-color: rgba(93, 64, 55, 0.9); /* بني داكن شبه شفاف */
+    color: #F5F5DC; /* لون نص فاتح */
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #E9C46A; /* خط ذهبي فاخر */
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #F5F5DC;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #E9C46A; /* لون ذهبي */
+    color: #5D4037;
+}
+
+main {
+    padding: 40px 10%;
+    /* خلفية شبه شفافة مع صورة خزامى خفيفة (تخيلية) - سنغير النمط إلى نقش عربي */
+    background: url('arabic-pattern-light.png') repeat, rgba(255, 255, 255, 0.85); /* خلفية بيضاء شبه شفافة أكثر وضوحاً */
+    background-blend-mode: multiply; 
+    min-height: 80vh;
+}
+
+/* صندوق التعريف الشفاف (الصفحة الأولى) */
+.definition-box {
+    background-color: rgba(233, 196, 106, 0.5); /* ذهبي فاتح شبه شفاف */
+    border: 3px solid #795548; /* إطار بني متوسط */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* خلفية العناوين */
+.section-title {
+    background-color: #5D4037; /* بني داكن للعناوين */
+    color: #F5F5DC; /* نص فاتح */
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 2em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.content-block {
+    margin-bottom: 40px;
+    padding: 20px;
+    border-left: 5px solid #E9C46A; /* خط جانبي ذهبي */
+    background-color: rgba(255, 255, 255, 0.7); /* خلفية للمحتوى شبه شفافة */
+    border-radius: 8px;
+    /* زيادة حجم خط المحتوى */
+    font-size: 1.1em; 
+}
+
+.type-list {
+    list-style-type: none;
+    padding-right: 0;
+}
+
+.type-list li:before {
+    content: "📜";
+    margin-left: 10px;
+    color: #5D4037;
+    font-weight: bold;
+}
+
+/* تنسيق صفحة المعلقات */
+.muallaqat-poem {
+    background-color: rgba(245, 245, 220, 0.6); /* بيج رملي شبه شفاف */
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+    border: 1px solid #795548;
+}
+
+.muallaqat-poem h3 {
+    color: #5D4037;
+    border-bottom: 2px solid #E9C46A;
+    padding-bottom: 5px;
+    margin-top: 0;
+    /* زيادة حجم عنوان القصيدة */
+    font-size: 1.6em; 
+}
+
+.poet-definition {
+    background-color: rgba(233, 196, 106, 0.3); /* ذهبي خفيف جداً شبه شفاف */
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-style: italic;
+    /* زيادة حجم خط التعريف الثانوي */
+    font-size: 1em; 
+}
+
+/* تنسيق تفاعل المراحل (stages.html) */
+.stage-details {
+    display: none; 
+    background-color: rgba(121, 85, 72, 0.1); /* بني خفيف جداً */
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    border: 1px dashed #5D4037;
+}
+.stage-header {
+    cursor: pointer; 
+    background-color: #E9C46A; /* ذهبي فاتح للعناوين القابلة للنقر */
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #5D4037;
+    transition: background-color 0.3s;
+}
+.stage-header:hover {
+    background-color: #D4A759; /* ذهبي أغمق قليلاً */
+}
+
+
+/* تنسيق خاص بصفحة أبي تمام (abu_tammam.html) */
+.poet-bio {
+    background-color: rgba(245, 245, 220, 0.7); /* بيج رملي شبه شفاف للتعريف */
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 2px dashed #795548;
+}
+.qasidah-container {
+    background-color: rgba(93, 64, 55, 0.1); /* بني داكن خفيف جداً للخلفية */
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    white-space: pre-wrap; 
+    direction: rtl;
+    text-align: right;
+    line-height: 2.5; /* تباعد أكبر للأبيات */
+    /* زيادة حجم خط القصيدة الرئيسي */
+    font-size: 1.4em;
+    color: #5D4037; 
+    border-left: 5px solid #E9C46A;
+}
+.story-box {
+    background-color: rgba(255, 255, 255, 0.9); /* أبيض شبه شفاف أكثر وضوحاً */
+    padding: 20px;
+    border-radius: 10px;
+    border-right: 5px solid #5D4037;
+    margin-top: 20px;
+}
+.video-placeholder {
+    text-align: center;
+    margin-top: 40px;
+    background-color: rgba(233, 196, 106, 0.4); /* ذهبي خفيف للخلفية */
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #5D4037;
+}
